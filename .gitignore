@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.DS_Store
+*.log
+.env*.local
+
+# 原始数据不入库，可通过 npm run data:fetch 重新下载
+data-pipeline/raw/
+
+# IDE
+.idea/
